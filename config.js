@@ -150,6 +150,52 @@ export const config = {
             technologies: ["Python", "ML/AI", "Backend Systems", "Networking", "IoT", "Network Security"]
         }
     ],
+    certifications: [
+        {
+            id: 1,
+            title: "Digital 101 – 30 Hours",
+            issuer: "FutureSkills Prime",
+            partner: "Nasscom (MeitY, Govt. of India)",
+            issueDate: "March 06, 2026",
+            image: "/certificates/digital-101.png",
+            badge: "Gold (70%+ Score)",
+            tags: ["Digital Literacy", "Emerging Tech", "Skills Assessment"]
+        },
+        {
+            id: 2,
+            title: "Java Foundation Certification",
+            issuer: "Infosys Springboard",
+            issueDate: "December 12, 2024",
+            image: "/certificates/java-foundation.png",
+            tags: ["Java", "OOPs", "Software Fundamentals"]
+        },
+        {
+            id: 3,
+            title: "Python Foundation Certification",
+            issuer: "Infosys Springboard",
+            issueDate: "August 20, 2024",
+            image: "/certificates/python-foundation.png",
+            tags: ["Python", "Algorithms", "Programming Basics"]
+        },
+        {
+            id: 4,
+            title: "Data Processing and Visualisation",
+            issuer: "FutureSkills Prime",
+            partner: "Nasscom",
+            issueDate: "February 03, 2026",
+            image: "/certificates/data-processing-visualisation.png",
+            tags: ["Data Processing", "Data Visualization", "Pandas", "Matplotlib"]
+        },
+        {
+            id: 5,
+            title: "Bootcamp on Software and Network Security Fundamentals",
+            issuer: "FutureSkills Prime",
+            partner: "C-DAC Hyderabad & NIELIT",
+            issueDate: "October 06, 2025",
+            image: "/certificates/software-network-security.png",
+            tags: ["Network Security", "Cryptography", "C-DAC Bootcamp", "Fundamentals"]
+        }
+    ],
     contactInfo: [
         {
             icon: <HiMail className="w-5 h-5" />,

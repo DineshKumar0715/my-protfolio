@@ -3,6 +3,7 @@ import React from 'react'
 import HeroSection from './components/HeroSection'
 import GithubProjects from './components/GithubProjects'
 import SkillsSection from './components/Skills'
+import CertificatesSection from './components/Certificates'
 import ExperienceSection from './components/Experience'
 import Link from 'next/link'
 import { motion } from 'framer-motion'
@@ -15,6 +16,7 @@ const Home = () => {
       <ExperienceSection />
       <GithubProjects />
       <SkillsSection />
+      <CertificatesSection />
       
       {/* Contact Button Section */}
       <section className="py-16 pb-24">
